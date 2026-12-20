@@ -1,0 +1,13 @@
+{
+  "name": "weekly-menu-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "start": "node tools.js serve",
+    "build": "node tools.js build",
+    "check": "node tools.js check",
+    "test": "node --test"
+  }
+}
