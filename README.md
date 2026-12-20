@@ -37,3 +37,4 @@ docker run --rm -p 127.0.0.1:8000:8000 ghcr.io/registerschuller/weekly-menu-cicd
 - GitHub Actions запускает три отдельные проверки Pull Request в main. При push в main повторно выполняются проверки, затем содержимое dist публикуется в GitHub Pages.
 
 При разработке и подготовке тестов использовался OpenAI Codex.
+- Задание Public Docker API скачивает образ без входа в GHCR, запускает отдельный контейнер и проверяет CORS, создание, чтение и удаление блюда через клиент.
