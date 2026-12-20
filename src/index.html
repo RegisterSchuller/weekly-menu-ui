@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Меню на неделю</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+<header>
+  <strong><span class="logo">✳</span> Моя кухня</strong>
+  <button id="status">Настроить сервер</button>
+</header>
+<main>
+  <section class="hero">
+    <div><h1>Меню на неделю</h1><div id="summary">Составьте план питания на семь дней</div></div>
+    <svg viewBox="0 0 310 150" aria-hidden="true">
+      <g transform="rotate(-23 80 80)">
+        <path fill="#468054" d="M110 85Q40 98 30 26Q88 22 110 85M102 77Q70 4 137 4Q149 45 102 77"/>
+        <path fill="#ffad42" d="M87 60Q116 38 133 67Q152 96 76 148Q52 157 66 106Z"/>
+        <path fill="none" stroke="#da703d" stroke-width="5" d="M81 75l19 10m-31 12 13 7m36-2-10-6"/>
+      </g>
+      <circle cx="204" cy="80" r="72" fill="#fffdf5"/>
+      <circle cx="204" cy="80" r="59" fill="#f7edd5" stroke="#dcdbbe" stroke-width="2"/>
+      <path fill="#6a924c" d="M185 97Q141 83 160 56Q152 28 184 41Q212 13 213 67Q238 24 255 59Q273 86 231 99Z"/>
+      <circle cx="228" cy="93" r="32" fill="#ee603f"/>
+      <path fill="#235f45" d="M228 76l-18-6 13-2 1-13 7 11 15-4-10 11 5 9Z"/>
+      <path fill="white" d="M166 78Q166 52 192 58Q224 56 211 94Q210 127 181 120Q144 119 166 78"/>
+      <circle cx="187" cy="88" r="17" fill="#ffbb31"/>
+    </svg>
+  </section>
+  <form id="connect">
+    <label for="server">Адрес сервера</label>
+    <input id="server" required value="http://localhost:8000" spellcheck="false">
+    <button class="primary">Подключиться</button>
+  </form>
+  <p role="alert" id="error"></p>
+  <nav id="days" aria-label="Дни недели"></nav>
+  <section class="row"><h2 id="title"></h2><button id="refresh">↻ Обновить</button></section>
+  <div id="cards"></div>
+</main>
+<dialog>
+  <form id="editor">
+    <h2>Добавить блюдо</h2>
+    <div id="when"></div>
+    <label>Название блюда<input id="name" required maxlength="120" placeholder="Овсянка с ягодами"></label>
+    <label>Калорийность, ккал<input id="kcal" type="number" required min="0" max="5000" value="300"></label>
+    <p role="alert" id="issue"></p>
+    <div class="row"><button id="cancel" type="button">Отмена</button><button class="primary">Добавить</button></div>
+  </form>
+</dialog>
+</html>
